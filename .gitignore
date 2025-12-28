@@ -1,0 +1,11 @@
+﻿# Replit / editor junk
+.config/
+.replit
+# Node
+node_modules/
+dist/
+client/dist/
+# Secrets
+.env
+# OS
+.DS_Store
